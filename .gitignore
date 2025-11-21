@@ -1,0 +1,47 @@
+# Rails Predictions Course - Git Ignore
+
+# This is the top-level .gitignore for the course repository
+# When you generate the Rails app, it will have its own .gitignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Personal notes (keep your learning journal private)
+notes/
+NOTES.md
+learning-journal.md
+
+# Database dumps
+*.sql
+*.sqlite3
+
+# Credentials (Rails will have its own encrypted credentials)
+config/master.key
+config/credentials/*.key
