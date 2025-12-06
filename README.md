@@ -5,7 +5,7 @@ Building **predictions.crashbytes.com** as a production Rails application while 
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 
 1. **Learn Rails** - Go from zero Rails experience to senior-level skills
 2. **Build Real App** - Rebuild predictions.crashbytes.com in Rails
@@ -15,7 +15,7 @@ Building **predictions.crashbytes.com** as a production Rails application while 
 
 ---
 
-## 📚 10-Week Curriculum
+## 10-Week Curriculum
 
 | Week | Module | Focus | Deploy Milestone |
 |------|--------|-------|------------------|
@@ -32,7 +32,7 @@ Building **predictions.crashbytes.com** as a production Rails application while 
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Backend
 - **Ruby**: 3.3.5 (via rbenv)
@@ -53,7 +53,7 @@ Building **predictions.crashbytes.com** as a production Rails application while 
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -98,7 +98,7 @@ cd predictions
 
 ---
 
-## 📖 Documentation Structure
+## Documentation Structure
 
 ```
 docs/
@@ -126,7 +126,7 @@ docs/
 
 ---
 
-## 🏷️ Git Tags
+## Git Tags
 
 Each module completion is tagged for easy navigation:
 
@@ -141,7 +141,7 @@ git checkout module-02-complete
 
 ---
 
-## 🎓 Learning Philosophy
+## Learning Philosophy
 
 ### Core Principles
 
@@ -172,7 +172,7 @@ validates :title, presence: true
 
 ---
 
-## 📅 Weekly Workflow
+## Weekly Workflow
 
 ### Monday
 - Publish previous week's blog post
@@ -196,7 +196,7 @@ validates :title, presence: true
 
 ---
 
-## 🔗 Resources
+## Resources
 
 ### Official Rails Resources
 - [Rails Guides](https://guides.rubyonrails.org) - Start here
@@ -219,27 +219,27 @@ validates :title, presence: true
 
 ---
 
-## 📊 Success Metrics
+## Success Metrics
 
 ### By End of Week 1
-- ✅ Rails development environment working
-- ✅ First model with full test coverage
-- ✅ Deployed to production
-- ✅ Comfortable with Rails console
+- Rails development environment working
+- First model with full test coverage
+- Deployed to production
+- Comfortable with Rails console
 
 ### By End of Week 10
-- ✅ predictions.crashbytes.com fully operational
-- ✅ All 8 predictions migrated from MDX
-- ✅ Admin can create/edit/delete predictions
-- ✅ Public can view and vote
-- ✅ JSON API functional
-- ✅ Production monitoring in place
-- ✅ 10 published blog posts
-- ✅ Ready for senior Rails interviews
+- predictions.crashbytes.com fully operational
+- All 8 predictions migrated from MDX
+- Admin can create/edit/delete predictions
+- Public can view and vote
+- JSON API functional
+- Production monitoring in place
+- 10 published blog posts
+- Ready for senior Rails interviews
 
 ---
 
-## 🤝 Getting Help
+## Getting Help
 
 ### When Stuck
 1. Read the error message carefully
@@ -259,7 +259,7 @@ validates :title, presence: true
 
 ---
 
-## 📝 Current Status
+## Current Status
 
 **Phase**: Initial Setup  
 **Module**: 0 (Pre-Module 1)  
@@ -276,22 +276,22 @@ validates :title, presence: true
 
 ---
 
-## 💡 What Makes This Different
+## What Makes This Different
 
-✅ **Real Production App** - Not a toy, actual predictions.crashbytes.com  
-✅ **TDD from Day 1** - Non-negotiable discipline builder  
-✅ **Deploy Week 1** - Production experience immediately  
-✅ **Modern Rails** - Hotwire, not outdated jQuery  
-✅ **PostgreSQL from Start** - No SQLite surprises  
-✅ **AI-Assisted** - Document Claude workflow openly  
-✅ **Senior Pace** - Intensive, bootcamp-style learning  
-✅ **Single Codebase** - Progressive complexity, not toy examples  
-✅ **Blog Integration** - Learning journey becomes CrashBytes content  
-✅ **Career Focused** - Portfolio piece + interview preparation  
+**Real Production App** - Not a toy, actual predictions.crashbytes.com  
+**TDD from Day 1** - Non-negotiable discipline builder  
+**Deploy Week 1** - Production experience immediately  
+**Modern Rails** - Hotwire, not outdated jQuery  
+**PostgreSQL from Start** - No SQLite surprises  
+**AI-Assisted** - Document Claude workflow openly  
+**Senior Pace** - Intensive, bootcamp-style learning  
+**Single Codebase** - Progressive complexity, not toy examples  
+**Blog Integration** - Learning journey becomes CrashBytes content  
+**Career Focused** - Portfolio piece + interview preparation  
 
 ---
 
-## 🚀 Ready to Start?
+## Ready to Start?
 
 ```bash
 # 1. Read the setup guide
@@ -306,7 +306,7 @@ rails new predictions --database=postgresql --css=tailwind
 # 4. Start building!
 ```
 
-**Let's turn you into a senior Rails developer in 10 weeks.** 🚀
+**Let's turn you into a senior Rails developer in 10 weeks.**
 
 ---
 
